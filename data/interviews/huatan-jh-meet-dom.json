@@ -7,8 +7,8 @@
   "title": "Meet Teacher Dom",
   "title_zh": "採訪 Dom 老師",
   "theme": "leaf",
-  "lead_en": "On December 15 you will interview Teacher Dom, show her Huatan, and visit your clubs together. Get ready here first.",
-  "lead_zh": "12 月 15 日，你們要採訪 Dom 老師、帶她認識花壇、一起參觀社團。先在這裡準備好！",
+  "lead_en": "On December 15 you will interview Teacher Dom, show her Huatan, and move and talk about the SDGs together. Get ready here first.",
+  "lead_zh": "12 月 15 日，你們要採訪 Dom 老師、帶她認識花壇，還要一起動一動、聊聊 SDGs。先在這裡準備好！",
   "bio": [
     {
       "en": "Dom Jones comes from California, in the United States.",
@@ -201,24 +201,12 @@
       "zh": "Dom 的人生故事",
       "items": [
         {
-          "en": "What was it like growing up in Compton?",
-          "zh": "在 Compton 長大是什麼感覺？"
-        },
-        {
           "en": "Who inspired you when you were young?",
-          "zh": "你小時候，是誰給了你力量？"
-        },
-        {
-          "en": "Why did you study communication and women's studies?",
-          "zh": "你為什麼念傳播學和婦女研究？"
+          "zh": "你小時候，是誰啟發了你？（第四組）"
         },
         {
           "en": "How did you learn Vietnamese and Tagalog?",
-          "zh": "你是怎麼學會越南語和他加祿語的？"
-        },
-        {
-          "en": "What was the hardest part of The Amazing Race?",
-          "zh": "參加《極速前進》最難的是什麼？"
+          "zh": "你是怎麼學會越南語和他加祿語的？（第一組）"
         }
       ]
     },
@@ -228,47 +216,47 @@
       "items": [
         {
           "en": "Why did you choose to live in Taiwan?",
-          "zh": "你為什麼選擇住在台灣？"
-        },
-        {
-          "en": "What is your favorite Taiwanese food?",
-          "zh": "你最喜歡的台灣食物是什麼？"
+          "zh": "你為什麼選擇住在台灣？（第三組）"
         },
         {
           "en": "What surprised you most about Taiwanese students?",
-          "zh": "台灣學生最讓你驚訝的是什麼？"
+          "zh": "台灣學生最讓你驚訝的是什麼？（第五組）"
+        },
+        {
+          "en": "What is your favorite Taiwanese food?",
+          "zh": "你最喜歡的台灣食物是什麼？（第一組）"
         }
       ]
     },
     {
       "en": "The SDGs",
-      "zh": "聯合國永續發展目標",
+      "zh": "永續發展目標",
       "items": [
         {
-          "en": "Which SDG is the most important to you, and why?",
-          "zh": "哪一個 SDG 對你最重要？為什麼？"
+          "en": "Why did you choose to promote the SDGs?",
+          "zh": "你為什麼選擇推廣 SDGs？（第四組）"
         },
         {
-          "en": "Why do you make cartoons about the SDGs?",
-          "zh": "你為什麼要做 SDGs 的動畫？"
+          "en": "Which SDG is the most important to you? Why?",
+          "zh": "哪一個 SDG 對你最重要？為什麼？（第二組）"
         },
         {
-          "en": "What can junior high students do for the SDGs?",
-          "zh": "國中生可以為 SDGs 做什麼？"
+          "en": "What can junior high school students do for the SDGs?",
+          "zh": "國中生可以為 SDGs 做什麼？（第二組）"
         }
       ]
     },
     {
-      "en": "Just for Fun",
-      "zh": "輕鬆一下",
+      "en": "Last but Not Least",
+      "zh": "最後兩題",
       "items": [
         {
-          "en": "What is your favorite English word?",
-          "zh": "你最喜歡的英文單字是什麼？"
+          "en": "In your view, what is the most important character a person can have?",
+          "zh": "你認為一個人最重要的品格是什麼？（第五組）"
         },
         {
-          "en": "What advice would you give your 14-year-old self?",
-          "zh": "你會給 14 歲的自己什麼建議？"
+          "en": "What advice would you give to us as 14-year-old students?",
+          "zh": "你會給我們這些 14 歲的學生什麼建議？（第三組）"
         }
       ]
     }
@@ -352,5 +340,11 @@
     "prompt_zh": "你最想問 Dom 哪一個問題？大聲練習說幾遍。",
     "sentence_en": "My question for Dom is: ______",
     "sentence_zh": "我想問 Dom 的問題是：______"
+  },
+  "questions_title_en": "Our Ten Questions",
+  "questions_title_zh": "我們的十個問題",
+  "questions_lead": {
+    "en": "These are the ten questions your school chose. Each group asks two of them. Practice your group's questions, and tap the star when you can say one smoothly.",
+    "zh": "這是學校選定的十個問題，每一組問兩題。先練好自己這組的問題，唸順了就點星星。"
   }
 }

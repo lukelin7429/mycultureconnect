@@ -269,7 +269,8 @@ def t_intro(s, d):
 
 
 def t_video(s, d):
-    return f'''<div class="hs hs-video">
+    small = " hs-video--compact" if s.get("compact") else ""  # 標題兩行時縮小影片框，免得說明被切掉
+    return f'''<div class="hs hs-video{small}">
   <h3 class="hs-head">{e(s["head_en"])}<span>{e(s["head_zh"])}</span></h3>
   <div class="hs-yt" data-yt="{e(s["yt"])}">
     <img src="https://i.ytimg.com/vi/{e(s["yt"])}/hqdefault.jpg" alt="">
@@ -572,6 +573,27 @@ def t_card(s, d):
 </div>'''
 
 
+ZH_NUM = "零一二三四五六七八九十"
+
+
+def t_interview(s, d):
+    """學生採訪：題目先出現，學生問完、Dom 回答後再點開她的答案（學校會把答案挖空做學習單）。"""
+    kws = "".join(f'<span class="hs-kw"><b>{e(k["en"])}</b>{e(k["zh"])}</span>'
+                  for k in s.get("keywords", []))
+    g = int(s["group"])
+    return f'''<div class="hs hs-iv" data-reveal-group>
+  <div class="hs-qbar"><span class="hs-qtag">🎤 {e(s["section_en"])} {e(s["section_zh"])}</span>
+    <span class="hs-ivgroup">Group {g} 第{ZH_NUM[g]}組</span><span class="hs-qn">Q{s["n"]}</span></div>
+  <div class="hs-q">{bi(e(s["q_en"]), e(s["q_zh"]))}</div>
+  <button type="button" class="hs-revealbtn">Dom's answer · Dom 的回答</button>
+  <div class="hs-ivans">
+    <p class="hs-body-en">{e(s["a_en"])}</p>
+    <p class="hs-body-zh">{e(s["a_zh"])}</p>
+    <div class="hs-kws">{kws}</div>
+  </div>
+</div>'''
+
+
 RENDER = {
     "title": t_title, "intro": t_intro, "video": t_video, "standup": t_standup,
     "topic": t_topic, "quiz": t_quiz, "bigstat": t_bigstat, "truefalse": t_truefalse,
@@ -579,6 +601,7 @@ RENDER = {
     "map": t_map, "phrases": t_phrases, "padlet": t_padlet, "closing": t_closing,
     "tpr": t_tpr, "count": t_count, "chant": t_chant, "people": t_people,
     "sort": t_sort, "photo": t_photo, "timeline": t_timeline, "card": t_card,
+    "interview": t_interview,
 }
 
 

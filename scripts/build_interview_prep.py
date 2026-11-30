@@ -107,8 +107,11 @@ def page(d):
     for g in d['questions']:
         qs.append(f'<h3 class="pv-qgroup">{e(g["en"])}<em>{e(g["zh"])}</em></h3><ul class="pv-lines">{rows(g["items"], start=k)}</ul>')
         k += len(g['items'])
-    sec('Questions You Can Ask', '可以問的問題', 'Pick the questions you like, practice them, and tap the star when you can say one smoothly. You can also write your own!',
-        '挑你喜歡的問題來練習，唸順了就點星星。也可以自己想新的問題！', ''.join(qs), short=('Questions', '問題'))
+    q_lead = d.get('questions_lead') or {
+        'en': 'Pick the questions you like, practice them, and tap the star when you can say one smoothly. You can also write your own!',
+        'zh': '挑你喜歡的問題來練習，唸順了就點星星。也可以自己想新的問題！'}
+    sec(d.get('questions_title_en', 'Questions You Can Ask'), d.get('questions_title_zh', '可以問的問題'),
+        q_lead['en'], q_lead['zh'], ''.join(qs), short=('Questions', '問題'))
     sec('Keep the Conversation Going', '接著追問', 'A great interviewer listens, then asks one more question.',
         '好的採訪者會先聽，再追問一題。', f'<ul class="pv-lines">{rows(d["followups"], start=100)}</ul>')
     sec('Show Dom Huatan', '帶 Dom 認識花壇', 'In the next class you will show Dom your school and share a local snack. Fill in the blanks with your own words.',

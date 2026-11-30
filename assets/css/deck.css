@@ -658,3 +658,16 @@ body.deck-body { background:var(--page); min-height:100vh; font-family:var(--san
    改成排進版面的第一行（靠右），誰也不會蓋到誰。 */
 .hs-title > .hs-school { position:static; order:-1; align-self:flex-end; margin-bottom:-6px; }
 
+
+/* student interview (花壇國中): the question shows first, Dom's answer opens on tap */
+.hs-ivgroup { background:var(--hs-soft); color:var(--hs-hi); border:2px solid var(--hs-key);
+  border-radius:999px; padding:6px 16px; font-size:20px; font-weight:800; font-family:var(--zh); }
+.hs-iv .hs-q .hs-en { font-size:36px; font-weight:700; } .hs-iv .hs-q .hs-zh { font-size:26px; }
+.hs-ivans { display:none; flex-direction:column; gap:10px; }
+.is-revealed .hs-ivans { display:flex; }
+.hs-iv .hs-body-en { font-size:27px; line-height:1.4; }
+.hs-iv .hs-body-zh { font-size:22px; line-height:1.5; }
+.hs-iv .hs-kw { padding:8px 10px; font-size:19px; }
+.hs-iv .hs-kw b { font-size:24px; }
+.hs-iv .hs-revealbtn { margin-top:auto; margin-bottom:auto; }
+.hs-video--compact .hs-yt { width:auto; height:236px; flex:0 0 auto; }

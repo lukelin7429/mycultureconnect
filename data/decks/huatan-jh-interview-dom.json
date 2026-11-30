@@ -1,0 +1,445 @@
+{
+  "slug": "huatan-jh-interview-dom",
+  "school": "花壇國中",
+  "school_en": "Huatan Junior High",
+  "date": "2026.12.15",
+  "year": "115",
+  "classes": "Interview Team 採訪小組",
+  "title": "學生採訪 Dom 老師",
+  "title_en": "Meet Teacher Dom: Student Interview",
+  "badge": {
+    "icon": "🎤",
+    "label": "INTERVIEW",
+    "lib": "🎤 Interview 採訪"
+  },
+  "theme": "leaf",
+  "footer": "Teacher Dom · Student Interview 學生採訪",
+  "slides": [
+    {
+      "type": "title",
+      "eyebrow_en": "Students Interview Teacher Dom",
+      "eyebrow_zh": "花壇國中學生採訪 Dom 老師",
+      "chips": [
+        {
+          "en": "Dom's Life Story",
+          "zh": "Dom 的人生故事"
+        },
+        {
+          "en": "Coming to Taiwan",
+          "zh": "來到台灣"
+        },
+        {
+          "en": "The SDGs",
+          "zh": "永續發展目標"
+        },
+        {
+          "en": "Last but Not Least",
+          "zh": "最後兩題"
+        }
+      ],
+      "strip": [
+        {
+          "num": "10",
+          "en": "questions from five groups",
+          "zh": "題，由五個小組提問"
+        },
+        {
+          "num": "3",
+          "en": "minutes for each question",
+          "zh": "分鐘，每一題的時間"
+        },
+        {
+          "num": "17",
+          "en": "SDGs: goals for a better world",
+          "zh": "個 SDGs：讓世界更好的目標"
+        }
+      ]
+    },
+    {
+      "type": "intro",
+      "head_en": "Hello, Huatan! I'm Dom!",
+      "head_zh": "花壇的大家好，我是 Dom！",
+      "lines": [
+        {
+          "en": "I come from California, USA.",
+          "zh": "我從美國加州來。"
+        },
+        {
+          "en": "I have been teaching students in Taiwan for a couple of years.",
+          "zh": "我在台灣教學生已經有幾年了。"
+        },
+        {
+          "en": "Today, you are the reporters!",
+          "zh": "今天，你們是記者！"
+        }
+      ],
+      "ask_en": "Group 4, you're first!",
+      "ask_zh": "第四組，請先問！"
+    },
+    {
+      "type": "phrases",
+      "head_en": "Reporter Tools",
+      "head_zh": "記者小工具：追問的句子",
+      "items": [
+        {
+          "en": "Could you tell us more about that?",
+          "zh": "可以再多說一點嗎？"
+        },
+        {
+          "en": "What do you mean by ______?",
+          "zh": "你說的 ______ 是什麼意思？"
+        },
+        {
+          "en": "Why do you think so?",
+          "zh": "你為什麼這樣想？"
+        },
+        {
+          "en": "Could you say that again, please?",
+          "zh": "可以請你再說一次嗎？"
+        },
+        {
+          "en": "Thank you for sharing your story.",
+          "zh": "謝謝你分享你的故事。"
+        }
+      ]
+    },
+    {
+      "type": "interview",
+      "n": 1,
+      "group": 4,
+      "section_en": "Dom's Life Story",
+      "section_zh": "Dom 的人生故事",
+      "q_en": "Who inspired you when you were young?",
+      "q_zh": "你小時候，是誰啟發了你？",
+      "a_en": "My grandmother, Delores Diamond, inspired me when I was young. She was a very selfless and kind-hearted person with a lot of love to share, and she taught me to always give and serve others.",
+      "a_zh": "我年輕時受到祖母 Delores Diamond 的啟發。她是一位非常無私且善良的人，總是充滿愛心並樂於分享，她教導我要永遠懂得付出並服務他人。",
+      "keywords": [
+        {
+          "en": "inspire",
+          "zh": "啟發"
+        },
+        {
+          "en": "grandmother",
+          "zh": "祖母"
+        },
+        {
+          "en": "selfless",
+          "zh": "無私的"
+        },
+        {
+          "en": "kind-hearted",
+          "zh": "善良的"
+        },
+        {
+          "en": "serve",
+          "zh": "服務"
+        }
+      ]
+    },
+    {
+      "type": "interview",
+      "n": 2,
+      "group": 1,
+      "section_en": "Dom's Life Story",
+      "section_zh": "Dom 的人生故事",
+      "q_en": "How did you learn Vietnamese and Tagalog?",
+      "q_zh": "你是怎麼學會越南語和他加祿語的？",
+      "a_en": "I joined special language learning programs for both Vietnamese and Tagalog. I also lived in those communities for many years and practiced speaking while working alongside many good friends.",
+      "a_zh": "我參加了越南語和他加祿語的專門語言學習課程。同時，我也在這些社群中生活了許多年，並透過與許多好朋友一起共事的機會練習口說。",
+      "keywords": [
+        {
+          "en": "language program",
+          "zh": "語言課程"
+        },
+        {
+          "en": "community",
+          "zh": "社群"
+        },
+        {
+          "en": "practice",
+          "zh": "練習"
+        },
+        {
+          "en": "friend",
+          "zh": "朋友"
+        }
+      ]
+    },
+    {
+      "type": "interview",
+      "n": 3,
+      "group": 3,
+      "section_en": "Coming to Taiwan",
+      "section_zh": "來到台灣",
+      "q_en": "Why did you choose to live in Taiwan?",
+      "q_zh": "你為什麼選擇住在台灣？",
+      "a_en": "Taiwan is a country full of peace, kindness, and love—I can feel it in the air and in the people every day. I love how much Taiwan cares for its people, how green and accessible everything is, and how fresh and delicious the local food and fruits are!",
+      "a_zh": "台灣是一個充滿和平、善良與愛的國家——我每天都能在空氣中以及人們身上感受到這份溫暖。我喜歡台灣對人民的關懷、到處綠意盎然且生活十分便利，而且當地的食物和水果都非常新鮮美味！",
+      "keywords": [
+        {
+          "en": "peace",
+          "zh": "和平"
+        },
+        {
+          "en": "kindness",
+          "zh": "善良"
+        },
+        {
+          "en": "green",
+          "zh": "綠意盎然的"
+        },
+        {
+          "en": "accessible",
+          "zh": "便利的"
+        },
+        {
+          "en": "delicious",
+          "zh": "美味的"
+        }
+      ]
+    },
+    {
+      "type": "interview",
+      "n": 4,
+      "group": 5,
+      "section_en": "Coming to Taiwan",
+      "section_zh": "來到台灣",
+      "q_en": "What surprised you most about Taiwanese students?",
+      "q_zh": "台灣學生最讓你驚訝的是什麼？",
+      "a_en": "Taiwanese students are very polite and hardworking. They can be a little shy to speak English at first, but they become brave and loud once a game starts! They are also quick learners who are deeply empathetic and caring toward others.",
+      "a_zh": "台灣學生非常有禮貌也很認真努力。他們一開始說英文時可能會有點害羞，但只要遊戲一開始，就會變得非常勇敢又熱情！此外，他們學習得很快，而且對他人充滿同理心與關懷。",
+      "keywords": [
+        {
+          "en": "polite",
+          "zh": "有禮貌的"
+        },
+        {
+          "en": "hardworking",
+          "zh": "認真努力的"
+        },
+        {
+          "en": "shy",
+          "zh": "害羞的"
+        },
+        {
+          "en": "brave",
+          "zh": "勇敢的"
+        },
+        {
+          "en": "empathetic",
+          "zh": "有同理心的"
+        }
+      ]
+    },
+    {
+      "type": "interview",
+      "n": 5,
+      "group": 1,
+      "section_en": "Coming to Taiwan",
+      "section_zh": "來到台灣",
+      "q_en": "What is your favorite Taiwanese food?",
+      "q_zh": "你最喜歡的台灣食物是什麼？",
+      "a_en": "My favorite Taiwanese fruits are guava and passion fruit. For food, I really love fresh Taiwanese vegetables!",
+      "a_zh": "我最喜歡的台灣水果是芭樂和百香果。至於食物，我非常喜歡新鮮的台灣蔬菜！",
+      "keywords": [
+        {
+          "en": "guava",
+          "zh": "芭樂"
+        },
+        {
+          "en": "passion fruit",
+          "zh": "百香果"
+        },
+        {
+          "en": "fresh",
+          "zh": "新鮮的"
+        },
+        {
+          "en": "vegetable",
+          "zh": "蔬菜"
+        }
+      ]
+    },
+    {
+      "type": "interview",
+      "n": 6,
+      "group": 4,
+      "section_en": "The SDGs",
+      "section_zh": "永續發展目標",
+      "q_en": "Why did you choose to promote the SDGs?",
+      "q_zh": "你為什麼選擇推廣 SDGs？",
+      "a_en": "When I was a child, my family lived in poverty, so I know life can be hard. The SDGs are 17 goals from the United Nations to make the world better for everyone by 2030. I work with the United Nations Association in California, and I want every student to know these goals. That is why I visit schools and share cartoons about the SDGs.",
+      "a_zh": "我小時候家裡很窮，所以我知道生活可以有多辛苦。SDGs 是聯合國訂的 17 個目標，希望在 2030 年以前，讓世界對每個人都更好。我和加州的聯合國協會一起工作，希望每個學生都認識這些目標。所以我走訪學校，和大家分享 SDGs 的動畫。",
+      "keywords": [
+        {
+          "en": "goal",
+          "zh": "目標"
+        },
+        {
+          "en": "United Nations",
+          "zh": "聯合國"
+        },
+        {
+          "en": "poverty",
+          "zh": "貧窮"
+        },
+        {
+          "en": "share",
+          "zh": "分享"
+        }
+      ]
+    },
+    {
+      "type": "interview",
+      "n": 7,
+      "group": 2,
+      "section_en": "The SDGs",
+      "section_zh": "永續發展目標",
+      "q_en": "Which SDG is the most important to you? Why?",
+      "q_zh": "哪一個 SDG 對你最重要？為什麼？",
+      "a_en": "Both SDG 4 (Quality Education) and SDG 3 (Good Health and Well-being) are deeply important to me. Education was my way forward in life, and good health is essential because without a healthy body and mind, we cannot accomplish anything else.",
+      "a_zh": "SDG 4（優質教育）和 SDG 3（健康與福祉）對我來說都非常重要。教育是我人生前進的道路，而健康的身體更是不可或缺的基礎，因為沒有健康的身心，我們就無法完成任何事情。",
+      "keywords": [
+        {
+          "en": "education",
+          "zh": "教育"
+        },
+        {
+          "en": "health",
+          "zh": "健康"
+        },
+        {
+          "en": "essential",
+          "zh": "不可或缺的"
+        },
+        {
+          "en": "accomplish",
+          "zh": "完成"
+        }
+      ]
+    },
+    {
+      "type": "interview",
+      "n": 8,
+      "group": 2,
+      "section_en": "The SDGs",
+      "section_zh": "永續發展目標",
+      "q_en": "What can junior high school students do for the SDGs?",
+      "q_zh": "國中生可以為 SDGs 做什麼？",
+      "a_en": "You can start with small actions every day. Bring your own water bottle and say no to plastic (SDG 12). Keep your school and town clean, and take care of trees and animals (SDG 11 and 15). Then share what you learn with your family. Small actions add up to big changes!",
+      "a_zh": "你們可以從每天的小行動開始。自己帶水壺，對塑膠說不（SDG 12）。保持學校和社區乾淨，照顧樹木和動物（SDG 11 和 15）。再把學到的分享給家人。小行動累積起來，就是大改變！",
+      "keywords": [
+        {
+          "en": "action",
+          "zh": "行動"
+        },
+        {
+          "en": "plastic",
+          "zh": "塑膠"
+        },
+        {
+          "en": "clean",
+          "zh": "乾淨的"
+        },
+        {
+          "en": "change",
+          "zh": "改變"
+        }
+      ]
+    },
+    {
+      "type": "interview",
+      "n": 9,
+      "group": 5,
+      "section_en": "Last but Not Least",
+      "section_zh": "最後兩題",
+      "q_en": "In your view, what is the most important character a person can have?",
+      "q_zh": "你認為一個人最重要的品格是什麼？",
+      "a_en": "I think kindness is the most important. Kindness is free, and everyone can give it. When I was young, I did not always get kindness, so now I try to give it to everyone I meet. One kind word can change someone's whole day.",
+      "a_zh": "我覺得最重要的是仁慈。仁慈不用花錢，每個人都給得起。我小時候不常被善待，所以現在我盡量善待每一個遇到的人。一句溫暖的話，可以改變一個人的一整天。",
+      "keywords": [
+        {
+          "en": "kindness",
+          "zh": "仁慈"
+        },
+        {
+          "en": "character",
+          "zh": "品格"
+        },
+        {
+          "en": "free",
+          "zh": "免費的"
+        },
+        {
+          "en": "kind word",
+          "zh": "溫暖的話"
+        }
+      ]
+    },
+    {
+      "type": "interview",
+      "n": 10,
+      "group": 3,
+      "section_en": "Last but Not Least",
+      "section_zh": "最後兩題",
+      "q_en": "What advice would you give to us as 14-year-old students?",
+      "q_zh": "你會給我們這些 14 歲的學生什麼建議？",
+      "a_en": "First, your background is not your limit. Where you start does not decide where you go. Second, your voice matters, so speak up, even in English! Third, don't be afraid of mistakes. Mistakes help you learn and grow.",
+      "a_zh": "第一，你的背景不是你的極限，你從哪裡出發，不決定你會走到哪裡。第二，你的聲音很重要，勇敢說出來，用英文也可以！第三，不要怕犯錯，犯錯能幫助你學習和成長。",
+      "keywords": [
+        {
+          "en": "advice",
+          "zh": "建議"
+        },
+        {
+          "en": "background",
+          "zh": "背景"
+        },
+        {
+          "en": "voice",
+          "zh": "聲音"
+        },
+        {
+          "en": "grow",
+          "zh": "成長"
+        }
+      ]
+    },
+    {
+      "type": "video",
+      "head_en": "Let's Move! Then Watch SDG 11",
+      "head_zh": "先動一動，再看 SDG 11 永續城鄉",
+      "yt": "13e7IjaoYJA",
+      "note_en": "Which part of Huatan fits SDG 11?",
+      "note_zh": "花壇的哪個地方和 SDG 11 有關？",
+      "compact": true
+    },
+    {
+      "type": "video",
+      "head_en": "Or Watch SDG 12",
+      "head_zh": "或看 SDG 12 負責任的消費與生產",
+      "yt": "KZ03usiTxZ4",
+      "note_en": "What in your school bag can you reuse?",
+      "note_zh": "你的書包裡，有什麼可以重複使用？",
+      "compact": true
+    },
+    {
+      "type": "pairshare",
+      "head_en": "Your Turn: Ask Dom!",
+      "head_zh": "換你們發問：問 Dom！",
+      "prompt_en": "Which SDG did you see in Huatan today? What can our class do for it?",
+      "prompt_zh": "今天在花壇的介紹裡，你看到了哪一個 SDG？我們班可以為它做什麼？",
+      "sentence_en": "In Huatan, I saw ______. Our class can ______.",
+      "sentence_zh": "在花壇，我看到 ______。我們班可以 ______。",
+      "time_en": "Raise your hand. Dom will pick three of you.",
+      "time_zh": "舉手發言，Dom 會點三位同學。"
+    },
+    {
+      "type": "closing",
+      "big_en": "Your voice<br>matters.",
+      "big_zh": "你的聲音很重要。",
+      "sign_en": "Thank you, Huatan Junior High!",
+      "sign_zh": "謝謝花壇國中！"
+    }
+  ]
+}
