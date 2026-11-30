@@ -1,0 +1,97 @@
+{
+  "slug": "tachu-elem-campus-tour",
+  "school": "大竹國小",
+  "school_en": "Tachu Elementary",
+  "date": "2026.12.08",
+  "title": "大竹國小校園英語導覽",
+  "title_en": "Tachu Campus Tour",
+  "theme": "leaf",
+  "source_note": "Script from the school (teacher Hung Chia-fang, LINE 2026-11-30), made with AI. One line changed: 'We have track and field and table tennis teams.' -> 'We have a track and field team and a table tennis team.' The 'My sport is ___' choices are ours.",
+  "words": [
+    {"en": "campus", "zh": "校園"},
+    {"en": "building", "zh": "建築；大樓"},
+    {"en": "bamboo", "zh": "竹子"},
+    {"en": "design", "zh": "設計"},
+    {"en": "eagle", "zh": "老鷹"},
+    {"en": "wings", "zh": "翅膀"},
+    {"en": "award", "zh": "獎項"},
+    {"en": "trees and plants", "zh": "樹木和植物"},
+    {"en": "English Village", "zh": "英語國際村"},
+    {"en": "airport", "zh": "機場"},
+    {"en": "hotel", "zh": "飯店"},
+    {"en": "restaurant", "zh": "餐廳"},
+    {"en": "sports class", "zh": "體育班"},
+    {"en": "track and field", "zh": "田徑"},
+    {"en": "table tennis", "zh": "桌球"},
+    {"en": "team", "zh": "隊伍"},
+    {"en": "teammates", "zh": "隊友"},
+    {"en": "medal", "zh": "獎牌"},
+    {"en": "practice", "zh": "練習"},
+    {"en": "favorite", "zh": "最喜歡的"}
+  ],
+  "parts": [
+    {
+      "en": "Part 1 · Guide A",
+      "zh": "第一部分・學生 A（一般班）",
+      "stops": [
+        {"en": "Our School", "zh": "開場及學校簡介", "lines": [
+          {"en": "Welcome to Tachu Elementary School!", "zh": "歡迎來到大竹國小！"},
+          {"en": "Our school is over 100 years old.", "zh": "我們學校已有百年歷史。"},
+          {"en": "We have 34 classes in our school.", "zh": "我們學校共有 34 個班級。"},
+          {"en": "Please follow me.", "zh": "請跟我來。"}
+        ]},
+        {"en": "Our School Buildings", "zh": "特色校園建築", "lines": [
+          {"en": "You can see bamboo designs in our school buildings.", "zh": "您可以在我們的校舍看到竹子的設計意象。"},
+          {"en": "Look up! It looks like an eagle spreading its wings.", "zh": "請往上看！它就像一隻展開翅膀的老鷹。"}
+        ]},
+        {"en": "Our New Building and Green Campus", "zh": "和平棟及生態校園", "lines": [
+          {"en": "This is our new school building.", "zh": "這是我們的新校舍。"},
+          {"en": "It won an architecture award in 2025.", "zh": "它於 2025 年獲得建築獎項。"},
+          {"en": "We have many trees and plants on our campus.", "zh": "我們的校園裡有許多樹木和植物。"}
+        ]},
+        {"en": "Our English Village", "zh": "英語國際村", "lines": [
+          {"en": "This is our English Village.", "zh": "這是我們的英語國際村。"},
+          {"en": "We can practice English at an airport, a hotel, and a restaurant.", "zh": "我們可以在機場、飯店及餐廳的情境中練習英語。"},
+          {"en": "We can also learn English with VR.", "zh": "我們也可以透過 VR 學習英語。"}
+        ]}
+      ]
+    },
+    {
+      "en": "Part 2 · Guide B",
+      "zh": "第二部分・學生 B（體育班）",
+      "stops": [
+        {"en": "Sports at Our School", "zh": "學校體育特色", "lines": [
+          {"en": "Our school is good at sports.", "zh": "我們學校的體育表現很優秀。"},
+          {"en": "We have a track and field team and a table tennis team.", "zh": "我們有田徑隊和桌球隊。"},
+          {"en": "Our teams have won many medals.", "zh": "我們的校隊獲得許多獎牌。"}
+        ]},
+        {"en": "My Sports Life", "zh": "個人訓練經驗", "lines": [
+          {"en": "I am in the sports class.", "zh": "我是體育班的學生。"},
+          {"en": "My sport is ___.", "zh": "我的運動專項是＿＿＿。"},
+          {"en": "This is where I practice.", "zh": "這是我平時練習的地方。"},
+          {"en": "I practice hard with my teammates.", "zh": "我和隊友一起努力練習。"},
+          {"en": "I love sports!", "zh": "我熱愛運動！"}
+        ], "choices": {
+          "en": "Fill in your sport. Pick the one that is yours:",
+          "zh": "填入你的運動專項，選你自己的那一句：",
+          "lines": [
+            {"en": "My sport is track and field.", "zh": "我的運動專項是田徑。"},
+            {"en": "My sport is table tennis.", "zh": "我的運動專項是桌球。"},
+            {"en": "My sport is running.", "zh": "我的運動專項是跑步。"},
+            {"en": "My sport is the long jump.", "zh": "我的運動專項是跳遠。"},
+            {"en": "My sport is the high jump.", "zh": "我的運動專項是跳高。"},
+            {"en": "My sport is the relay.", "zh": "我的運動專項是接力。"}
+          ]
+        }},
+        {"en": "Let's Talk", "zh": "與外師互動", "lead_en": "Now ask Teacher Dom! Listen carefully to the answer.", "lead_zh": "換你問 Dom 老師！仔細聽老師的回答。", "lines": [
+          {"en": "Do you like sports?", "zh": "您喜歡運動嗎？"},
+          {"en": "What is your favorite sport?", "zh": "您最喜歡什麼運動？"}
+        ]},
+        {"en": "Thank You", "zh": "導覽結尾", "lines": [
+          {"en": "We hope you like our school.", "zh": "希望您喜歡我們的學校。"},
+          {"en": "Thank you for visiting our school!", "zh": "謝謝您來參觀我們的學校！"}
+        ]}
+      ]
+    }
+  ]
+}

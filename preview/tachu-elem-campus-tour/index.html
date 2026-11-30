@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tour Practice: Tachu Campus Tour · Tachu Elementary — My Culture Connect</title>
+<meta name="description" content="Practice the English campus tour before Teacher Dom visits Tachu Elementary.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<style>  :root { --key:#2f7d3b; --key2:#1f5e2b; --bg:#eef6ec; --ink:#17301c; --card:#fff; --line:rgba(0,0,0,.09);
+    --zh:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:17px/1.55 -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  em { font-style:normal; font-family:var(--zh); font-weight:400; }
+  button { font:inherit; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 18px; }
+
+  .pv-hero { background:linear-gradient(140deg, var(--key), var(--key2)); color:#fff; padding:34px 0 30px;
+    position:relative; overflow:hidden; }
+  .pv-hero::before, .pv-hero::after { content:""; position:absolute; border-radius:50%; background:rgba(255,255,255,.1); }
+  .pv-hero::before { width:340px; height:340px; right:-110px; top:-130px; animation:drift 9s ease-in-out infinite alternate; }
+  .pv-hero::after { width:190px; height:190px; right:120px; bottom:-120px; animation:drift 11s ease-in-out infinite alternate-reverse; }
+  @keyframes drift { to { transform:translate(-22px, 18px) scale(1.08); } }
+  .pv-hero .wrap { position:relative; z-index:1; }
+  .pv-tag { display:inline-block; background:rgba(255,255,255,.2); border-radius:999px; padding:5px 14px;
+    font-size:.82rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; }
+  .pv-tag em { margin-left:8px; letter-spacing:0; }
+  .pv-hero h1 { margin:14px 0 2px; font-size:clamp(2.3rem, 8vw, 3.6rem); line-height:1.04; letter-spacing:-.01em; }
+  .pv-hero .zh { font-family:var(--zh); font-size:clamp(1.25rem, 4.2vw, 1.7rem); opacity:.95; }
+  .pv-meta { margin-top:14px; font-weight:700; opacity:.95; }
+  .pv-meta em { margin-left:6px; }
+  .pv-how { margin:18px 0 0; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:8px 10px; }
+  .pv-how li { background:rgba(0,0,0,.16); border-radius:12px; padding:8px 13px; font-size:.92rem; font-weight:700; }
+  .pv-how li em { display:block; font-size:.82rem; opacity:.9; }
+
+  .pv-bar { position:sticky; top:0; z-index:5; background:rgba(255,255,255,.94); backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line); }
+  .pv-bar .wrap { display:flex; align-items:center; gap:14px; padding-top:10px; padding-bottom:10px; }
+  .pv-count { font-weight:800; color:var(--key2); white-space:nowrap; font-size:.95rem; }
+  .pv-count em { margin-left:6px; color:var(--ink); opacity:.7; }
+  .pv-track { flex:1; height:10px; border-radius:999px; background:var(--line); overflow:hidden; }
+  .pv-fill { height:100%; width:0; border-radius:999px; background:var(--key); transition:width .5s cubic-bezier(.2,.8,.2,1); }
+
+  .pv-sec { padding:34px 0 6px; }
+  .pv-sec h2 { margin:0 0 4px; font-size:1.5rem; display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+  .pv-sec h2 span { flex:none; width:36px; height:36px; border-radius:50%; background:var(--key); color:#fff;
+    display:grid; place-content:center; font-size:1.05rem; }
+  .pv-sec h2 em { font-size:1.05rem; opacity:.7; }
+  .pv-lead { margin:6px 0 16px; opacity:.85; }
+  .pv-lead em { display:block; font-size:.93rem; }
+
+  .pv-say { flex:none; width:52px; height:52px; border-radius:50%; border:0; background:var(--key); color:#fff;
+    display:grid; place-content:center; box-shadow:0 5px 14px rgba(0,0,0,.16); transition:transform .15s, background .2s; }
+  .pv-say svg { width:27px; height:27px; fill:currentColor; }
+  .pv-say svg .w1, .pv-say svg .w2 { fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; opacity:.55; }
+  .pv-say:hover { transform:scale(1.07); background:var(--key2); }
+  .pv-say:active { transform:scale(.94); }
+  .is-playing > .pv-say, .pv-say.is-playing { background:var(--key2); animation:pulse 1s ease-in-out infinite; }
+  .is-playing .w1, .pv-say.is-playing .w1 { animation:wave .9s ease-in-out infinite; }
+  .is-playing .w2, .pv-say.is-playing .w2 { animation:wave .9s ease-in-out .18s infinite; }
+  @keyframes pulse { 50% { box-shadow:0 0 0 11px color-mix(in srgb, var(--key) 22%, transparent); } }
+  @keyframes wave { 50% { opacity:1; } }
+
+  .pv-idea, .pv-think .frame { display:flex; gap:16px; align-items:flex-start; background:var(--card);
+    border-radius:20px; padding:20px; box-shadow:0 8px 26px rgba(0,0,0,.06); }
+  .pv-idea h3 { margin:0 0 6px; font-size:1.2rem; color:var(--key2); }
+  .pv-idea h3 em { margin-left:8px; font-size:1rem; color:var(--ink); opacity:.7; }
+  .pv-idea p { margin:0; font-size:1.2rem; font-weight:600; line-height:1.45; }
+  .pv-idea p.zh { font-family:var(--zh); font-weight:400; font-size:1.02rem; margin-top:6px; opacity:.8; }
+
+  .pv-tools { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 16px; }
+  .pv-tool { border:2px solid var(--key); background:transparent; color:var(--key2); border-radius:999px;
+    padding:8px 16px; font-weight:800; font-size:.93rem; transition:background .2s, color .2s; }
+  .pv-tool em { margin-left:6px; }
+  .pv-tool:hover, .pv-tool[aria-pressed="true"] { background:var(--key); color:#fff; }
+
+  .pv-words { list-style:none; margin:0; padding:0; display:grid; gap:14px; grid-template-columns:repeat(auto-fill, minmax(178px, 1fr)); }
+  .pv-word { position:relative; background:var(--card); border-radius:20px; padding:18px 14px 16px; text-align:center;
+    box-shadow:0 8px 24px rgba(0,0,0,.06); cursor:pointer; border:2px solid transparent;
+    transition:transform .18s, border-color .2s, box-shadow .2s; }
+  .pv-word:hover { transform:translateY(-4px); box-shadow:0 14px 30px rgba(0,0,0,.1); }
+  .pv-word.is-playing { border-color:var(--key); }
+  .pv-word .pv-say { margin:0 auto 10px; }
+  .pv-word b { display:block; font-size:1.5rem; line-height:1.15; }
+  .pv-word em { display:block; margin-top:3px; font-size:1.05rem; opacity:.75; }
+
+  .pv-lines { list-style:none; margin:0; padding:0; display:grid; gap:12px; }
+  .pv-line { display:flex; align-items:center; gap:16px; background:var(--card); border-radius:18px; padding:14px 16px;
+    box-shadow:0 8px 24px rgba(0,0,0,.06); border:2px solid transparent; transition:border-color .2s; }
+  .pv-line.is-playing { border-color:var(--key); }
+  .pv-line > div, .pv-think .frame > div { flex:1; min-width:0; }
+  .pv-line b, .pv-think .frame b { display:block; font-size:1.28rem; line-height:1.3; }
+  .pv-line em, .pv-think .frame em { display:block; font-size:1rem; opacity:.75; }
+
+  .pv-star { flex:none; width:42px; height:42px; border-radius:50%; border:2px solid var(--line); background:transparent;
+    color:rgba(0,0,0,.2); font-size:1.25rem; line-height:1; transition:transform .2s, color .2s, border-color .2s, background .2s; }
+  .pv-word .pv-star { position:absolute; top:8px; right:8px; width:34px; height:34px; font-size:1.05rem; }
+  .pv-star:hover { transform:scale(1.12); }
+  .pv-star[aria-pressed="true"] { color:#fff; background:#f5b301; border-color:#f5b301; animation:pop .4s cubic-bezier(.2,1.6,.4,1); }
+  @keyframes pop { 0% { transform:scale(.6) rotate(-30deg); } }
+
+  .pv-think .q { margin:0 0 14px; font-size:1.35rem; font-weight:700; line-height:1.35; }
+  .pv-think .q em { display:block; font-size:1.05rem; opacity:.75; margin-top:4px; }
+
+  .pv-done { margin:38px 0 0; background:var(--key); color:#fff; border-radius:22px; padding:26px 22px; text-align:center; }
+  .pv-done b { display:block; font-size:1.5rem; }
+  .pv-done em { display:block; margin-top:4px; opacity:.95; }
+  .pv-foot { padding:26px 0 46px; font-size:.86rem; opacity:.65; text-align:center; }
+  .pv-foot a { color:inherit; }
+
+  .rv { opacity:0; transform:translateY(18px); transition:opacity .55s ease, transform .55s cubic-bezier(.2,.8,.2,1);
+    transition-delay:calc(var(--i, 0) * 45ms); }
+  .rv.in { opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce) {
+    .rv { opacity:1; transform:none; transition:none; }
+    .pv-hero::before, .pv-hero::after, .pv-say { animation:none !important; }
+  }
+  @media (max-width:520px) {
+    body { font-size:16px; }
+    .pv-words { grid-template-columns:repeat(2, 1fr); gap:10px; }
+    .pv-word b { font-size:1.25rem; }
+    .pv-line { gap:12px; padding:12px; }
+    .pv-line b, .pv-think .frame b { font-size:1.12rem; }
+    .pv-idea { flex-direction:column; }
+  }
+
+  .pv-nav { display:flex; gap:8px; overflow-x:auto; padding-bottom:10px; scrollbar-width:none; }
+  .pv-nav::-webkit-scrollbar { display:none; }
+  .pv-nav a { flex:none; text-decoration:none; color:var(--key2); background:var(--bg); border-radius:999px;
+    padding:5px 13px; font-size:.85rem; font-weight:800; transition:background .2s, color .2s; }
+  .pv-nav a em { margin-left:5px; font-weight:400; }
+  .pv-nav a:hover { background:var(--key); color:#fff; }
+  .pv-sec { scroll-margin-top:96px; }
+  .pv-group { margin:22px 0 12px; font-size:1.08rem; display:flex; align-items:baseline; gap:8px; color:var(--key2); }
+  .pv-group em { color:var(--ink); opacity:.7; font-size:.95rem; }
+  .pv-group small { margin-left:auto; background:var(--key); color:#fff; border-radius:999px; padding:1px 10px; font-size:.8rem; }
+  .pv-lines--plain .pv-line, .pv-lines--plain li { box-shadow:none; background:rgba(255,255,255,.7); }
+  .pv-lines--plain li { display:flex; align-items:center; gap:16px; border-radius:18px; padding:12px 16px; border:2px solid transparent; }
+  .pv-lines--plain li > div { flex:1; min-width:0; }
+  .pv-lines--plain b { display:block; font-size:1.2rem; line-height:1.3; }
+  .pv-lines--plain em { display:block; opacity:.75; }
+  .pv-lines--plain li.is-playing { border-color:var(--key); }
+  .pv-read { list-style:none; counter-reset:r; margin:0; padding:22px; background:var(--card); border-radius:22px;
+    box-shadow:0 8px 26px rgba(0,0,0,.06); display:grid; gap:6px; }
+  .pv-rl { display:flex; align-items:center; gap:14px; padding:8px; border-radius:14px; transition:background .25s; }
+  .pv-rl .pv-say { width:40px; height:40px; }
+  .pv-rl .pv-say svg { width:21px; height:21px; }
+  .pv-rl > div { flex:1; min-width:0; }
+  .pv-rl b { display:block; font-size:1.18rem; line-height:1.35; font-weight:600; }
+  .pv-rl em { display:block; font-size:.95rem; opacity:.7; }
+  .pv-rl.is-playing { background:var(--bg); }
+  .pv-rl.is-playing b { color:var(--key2); }
+
+  .pv-game { background:var(--card); border-radius:24px; padding:22px; box-shadow:0 10px 30px rgba(0,0,0,.07); text-align:center; }
+  .pv-game-top { display:flex; justify-content:space-between; font-weight:800; color:var(--key2); margin-bottom:14px; }
+  .pv-game-play { border:0; background:var(--key); color:#fff; border-radius:999px; padding:14px 28px 14px 22px;
+    display:inline-flex; align-items:center; gap:12px; font-weight:800; font-size:1.15rem; box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:transform .15s, background .2s; }
+  .pv-game-play svg { width:30px; height:30px; fill:currentColor; }
+  .pv-game-play em { margin-left:6px; font-weight:400; }
+  .pv-game-play:hover { transform:scale(1.05); background:var(--key2); }
+  .pv-game-play.is-playing { animation:pulse 1s ease-in-out infinite; }
+  .pv-game-opts { display:grid; grid-template-columns:repeat(2, 1fr); gap:12px; margin-top:18px; }
+  .pv-game-opts button { border:2px solid var(--line); background:var(--bg); color:var(--ink); border-radius:16px;
+    padding:16px 10px; font-family:var(--zh); font-size:1.25rem; transition:transform .15s, border-color .2s, background .2s; }
+  .pv-game-opts button:hover { transform:translateY(-2px); border-color:var(--key); }
+  .pv-game-opts button.right { background:#2f9e5b; border-color:#2f9e5b; color:#fff; animation:pop .35s; }
+  .pv-game-opts button.wrong { background:#d64545; border-color:#d64545; color:#fff; animation:shake .35s; }
+  .pv-game-opts button small { display:block; font-family:inherit; font-size:.85rem; opacity:.9; margin-top:2px; }
+  @keyframes shake { 25% { transform:translateX(-6px); } 75% { transform:translateX(6px); } }
+  .pv-game-msg { min-height:1.6em; margin:14px 0 0; font-weight:800; font-size:1.1rem; }
+
+  .tp-roles { display:grid; gap:14px; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); }
+  .tp-role { background:var(--card); border-radius:20px; padding:18px 20px; box-shadow:0 8px 24px rgba(0,0,0,.06);
+    border-top:6px solid var(--key); }
+  .tp-role b { display:block; font-size:1.25rem; color:var(--key2); }
+  .tp-role em { display:block; font-size:1rem; opacity:.8; }
+  .tp-role ol { margin:10px 0 0; padding-left:1.3em; }
+  .tp-role li { margin:3px 0; font-weight:600; }
+  .tp-role li em { display:inline; margin-left:6px; font-weight:400; font-size:.92rem; }
+  .tp-stop { margin:26px 0 10px; display:flex; align-items:center; gap:12px; font-size:1.18rem; }
+  .tp-stop i { flex:none; font-style:normal; width:30px; height:30px; border-radius:9px; background:var(--key2); color:#fff;
+    display:grid; place-content:center; font-size:.95rem; font-weight:800; }
+  .tp-stop em { opacity:.7; font-size:1rem; }
+  .tp-lead { margin:-2px 0 10px; opacity:.85; }
+  .tp-lead em { display:block; font-size:.93rem; }
+  .pv-read { padding:14px 16px; }
+  .pv-rl .pv-star { width:38px; height:38px; font-size:1.1rem; }
+  .tp-choices { margin:14px 0 0; padding:14px 16px; border-radius:18px; background:var(--bg); }
+  .tp-choices p { margin:0 0 8px; font-weight:700; }
+  .tp-choices p em { display:block; font-weight:400; font-size:.93rem; opacity:.8; }
+</style>
+</head>
+<body>
+<header class="pv-hero"><div class="wrap">
+  <span class="pv-tag">Tour Practice<em>導覽練習</em></span>
+  <h1>Tachu Campus Tour</h1>
+  <div class="zh">大竹國小校園英語導覽</div>
+  <div class="pv-meta">Tachu Elementary 大竹國小 · Student Guides 小小導覽員 · 2026.12.08
+    <em>Teacher Dom 來訪之前，先把你的導覽詞練熟。</em></div>
+  <ul class="pv-how">
+    <li>🔊 Tap to listen<em>點一下，聽發音</em></li>
+    <li>🗣 Say it out loud<em>跟著大聲唸</em></li>
+    <li>★ Tap the star when you can say it<em>會說了，就點星星</em></li>
+  </ul>
+</div></header>
+
+<div class="pv-bar"><div class="wrap">
+  <span class="pv-count"><span id="n">0</span> / <span id="t">0</span> ★<em>我會說了</em></span>
+  <div class="pv-track"><div class="pv-fill" id="fill"></div></div>
+</div><nav class="pv-nav wrap"><a href="#s1">Tour<em>導覽</em></a><a href="#s2">Words<em>單字</em></a><a href="#s3">Game<em>遊戲</em></a><a href="#s4">Guide A<em>學生 A</em></a><a href="#s5">Guide B<em>學生 B</em></a></nav></div>
+
+<main class="wrap">
+<section class="pv-sec rv" id="s1"><h2><span>1</span>How the Tour Works<em>導覽怎麼進行</em></h2><p class="pv-lead">Two guides take Teacher Dom around the school. Find your part and practice your lines.<em>兩位小小導覽員帶 Dom 老師參觀校園。找到你負責的段落，練熟你的台詞。</em></p><div class="tp-roles"><div class="tp-role"><b>Part 1 · Guide A</b><em>第一部分・學生 A（一般班）</em><ol style="list-style:none;padding:0"><li>1. Our School<em>開場及學校簡介</em></li><li>2. Our School Buildings<em>特色校園建築</em></li><li>3. Our New Building and Green Campus<em>和平棟及生態校園</em></li><li>4. Our English Village<em>英語國際村</em></li></ol></div><div class="tp-role"><b>Part 2 · Guide B</b><em>第二部分・學生 B（體育班）</em><ol style="list-style:none;padding:0"><li>5. Sports at Our School<em>學校體育特色</em></li><li>6. My Sports Life<em>個人訓練經驗</em></li><li>7. Let&#x27;s Talk<em>與外師互動</em></li><li>8. Thank You<em>導覽結尾</em></li></ol></div></div></section><section class="pv-sec rv" id="s2"><h2><span>2</span>Tour Words<em>導覽單字</em></h2><p class="pv-lead">20 words you will use on the tour. Tap a card to hear it, then say it three times.<em>導覽會用到的 20 個字。點卡片聽發音，跟著唸三次。</em></p><div class="pv-tools"><button type="button" class="pv-tool" id="all">▶ Play all<em>全部播放</em></button><button type="button" class="pv-tool" id="slow" aria-pressed="false">🐢 Slow<em>慢速</em></button></div><ul class="pv-words"><li class="pv-word rv" style="--i:0" data-id="w0" data-zh="校園" data-en="campus"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/534d11da098abe.mp3" aria-label="Listen: campus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>campus</b><em>校園</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:1" data-id="w1" data-zh="建築；大樓" data-en="building"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/b2b0fe1fd77525.mp3" aria-label="Listen: building"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>building</b><em>建築；大樓</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:2" data-id="w2" data-zh="竹子" data-en="bamboo"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/739b25ec8c87fe.mp3" aria-label="Listen: bamboo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>bamboo</b><em>竹子</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:3" data-id="w3" data-zh="設計" data-en="design"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/1e230a006b6959.mp3" aria-label="Listen: design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>design</b><em>設計</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:4" data-id="w4" data-zh="老鷹" data-en="eagle"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/c88db33b175641.mp3" aria-label="Listen: eagle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>eagle</b><em>老鷹</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:5" data-id="w5" data-zh="翅膀" data-en="wings"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/248110f86457a7.mp3" aria-label="Listen: wings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>wings</b><em>翅膀</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:6" data-id="w6" data-zh="獎項" data-en="award"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/cb5410f4eed52f.mp3" aria-label="Listen: award"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>award</b><em>獎項</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:7" data-id="w7" data-zh="樹木和植物" data-en="trees and plants"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/35dd278507b60a.mp3" aria-label="Listen: trees and plants"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>trees and plants</b><em>樹木和植物</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:8" data-id="w8" data-zh="英語國際村" data-en="English Village"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/ef4f77e98fe0a0.mp3" aria-label="Listen: English Village"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>English Village</b><em>英語國際村</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:9" data-id="w9" data-zh="機場" data-en="airport"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/06ed809e7ac048.mp3" aria-label="Listen: airport"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>airport</b><em>機場</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:10" data-id="w10" data-zh="飯店" data-en="hotel"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/31a622b9fb96bb.mp3" aria-label="Listen: hotel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>hotel</b><em>飯店</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:11" data-id="w11" data-zh="餐廳" data-en="restaurant"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/a140adb8689cc0.mp3" aria-label="Listen: restaurant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>restaurant</b><em>餐廳</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:12" data-id="w12" data-zh="體育班" data-en="sports class"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/b94e2c204370e5.mp3" aria-label="Listen: sports class"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>sports class</b><em>體育班</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:13" data-id="w13" data-zh="田徑" data-en="track and field"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/ca07169c8a9d26.mp3" aria-label="Listen: track and field"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>track and field</b><em>田徑</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:14" data-id="w14" data-zh="桌球" data-en="table tennis"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/d7ad4baa03930c.mp3" aria-label="Listen: table tennis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>table tennis</b><em>桌球</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:15" data-id="w15" data-zh="隊伍" data-en="team"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/04c15cb2af691b.mp3" aria-label="Listen: team"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>team</b><em>隊伍</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:16" data-id="w16" data-zh="隊友" data-en="teammates"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/c2ea0ef5bf9b72.mp3" aria-label="Listen: teammates"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>teammates</b><em>隊友</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:17" data-id="w17" data-zh="獎牌" data-en="medal"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/d7f0238c5c247a.mp3" aria-label="Listen: medal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>medal</b><em>獎牌</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:18" data-id="w18" data-zh="練習" data-en="practice"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/3074a2c674d149.mp3" aria-label="Listen: practice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>practice</b><em>練習</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-word rv" style="--i:19" data-id="w19" data-zh="最喜歡的" data-en="favorite"><button type="button" class="pv-say pv-say--card" data-src="/assets/audio/preview/2d148825e3465d.mp3" aria-label="Listen: favorite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><b>favorite</b><em>最喜歡的</em><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li></ul></section><section class="pv-sec rv" id="s3"><h2><span>3</span>Listening Game<em>聽力小遊戲</em></h2><p class="pv-lead">Listen to a word. Tap what it means. Ten rounds — how many can you get?<em>聽一個英文字，點出它的中文意思。一共十題，你能答對幾題？</em></p><div class="pv-game" id="game">
+  <div class="pv-game-top"><span id="g-round">Round 1 / 10</span><span id="g-score">★ 0</span></div>
+  <button type="button" class="pv-game-play" id="g-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9.2a4 4 0 0 1 0 5.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Start<em>開始</em></span></button>
+  <div class="pv-game-opts" id="g-opts"></div>
+  <p class="pv-game-msg" id="g-msg" aria-live="polite"></p>
+</div></section><section class="pv-sec rv" id="s4"><h2><span>4</span>Part 1 · Guide A<em>第一部分・學生 A（一般班）</em></h2><p class="pv-lead">Listen to each line, then say it like a real guide: loud, slow, and with a smile. Tap the star when you can say it without looking.<em>每一句先聽，再像真正的導覽員一樣說出來：大聲、慢慢說、面帶微笑。不看稿也會說了，就點星星。</em></p><div class="pv-tools"><button type="button" class="pv-tool" id="story">▶ Play the whole tour<em>播放整段導覽</em></button></div><h3 class="tp-stop"><i>1</i><span>Our School <em>開場及學校簡介</em></span></h3><ol class="pv-read"><li class="pv-rl rv" style="--i:0" data-id="pv-rl100"><button type="button" class="pv-say" data-src="/assets/audio/preview/35777e14068fe5.mp3" aria-label="Listen: Welcome to Tachu Elementary School!"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>Welcome to Tachu Elementary School!</b><em>歡迎來到大竹國小！</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:1" data-id="pv-rl101"><button type="button" class="pv-say" data-src="/assets/audio/preview/ab6e5597b8bac4.mp3" aria-label="Listen: Our school is over 100 years old."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>Our school is over 100 years old.</b><em>我們學校已有百年歷史。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:2" data-id="pv-rl102"><button type="button" class="pv-say" data-src="/assets/audio/preview/0ac95b9b5cf881.mp3" aria-label="Listen: We have 34 classes in our school."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>We have 34 classes in our school.</b><em>我們學校共有 34 個班級。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:3" data-id="pv-rl103"><button type="button" class="pv-say" data-src="/assets/audio/preview/1e0f742d893902.mp3" aria-label="Listen: Please follow me."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>Please follow me.</b><em>請跟我來。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li></ol><h3 class="tp-stop"><i>2</i><span>Our School Buildings <em>特色校園建築</em></span></h3><ol class="pv-read"><li class="pv-rl rv" style="--i:0" data-id="pv-rl200"><button type="button" class="pv-say" data-src="/assets/audio/preview/9b44a283d98edf.mp3" aria-label="Listen: You can see bamboo designs in our school buildings."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>You can see bamboo designs in our school buildings.</b><em>您可以在我們的校舍看到竹子的設計意象。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:1" data-id="pv-rl201"><button type="button" class="pv-say" data-src="/assets/audio/preview/4c2c371ab02352.mp3" aria-label="Listen: Look up! It looks like an eagle spreading its wings."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>Look up! It looks like an eagle spreading its wings.</b><em>請往上看！它就像一隻展開翅膀的老鷹。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li></ol><h3 class="tp-stop"><i>3</i><span>Our New Building and Green Campus <em>和平棟及生態校園</em></span></h3><ol class="pv-read"><li class="pv-rl rv" style="--i:0" data-id="pv-rl300"><button type="button" class="pv-say" data-src="/assets/audio/preview/845ad87200d68a.mp3" aria-label="Listen: This is our new school building."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>This is our new school building.</b><em>這是我們的新校舍。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:1" data-id="pv-rl301"><button type="button" class="pv-say" data-src="/assets/audio/preview/b824c5e2c4ef69.mp3" aria-label="Listen: It won an architecture award in 2025."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>It won an architecture award in 2025.</b><em>它於 2025 年獲得建築獎項。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:2" data-id="pv-rl302"><button type="button" class="pv-say" data-src="/assets/audio/preview/f0594d9578eb49.mp3" aria-label="Listen: We have many trees and plants on our campus."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>We have many trees and plants on our campus.</b><em>我們的校園裡有許多樹木和植物。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li></ol><h3 class="tp-stop"><i>4</i><span>Our English Village <em>英語國際村</em></span></h3><ol class="pv-read"><li class="pv-rl rv" style="--i:0" data-id="pv-rl400"><button type="button" class="pv-say" data-src="/assets/audio/preview/ebbe842fc6eb02.mp3" aria-label="Listen: This is our English Village."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>This is our English Village.</b><em>這是我們的英語國際村。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:1" data-id="pv-rl401"><button type="button" class="pv-say" data-src="/assets/audio/preview/12b113fa52f5b5.mp3" aria-label="Listen: We can practice English at an airport, a hotel, and a restaurant."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>We can practice English at an airport, a hotel, and a restaurant.</b><em>我們可以在機場、飯店及餐廳的情境中練習英語。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:2" data-id="pv-rl402"><button type="button" class="pv-say" data-src="/assets/audio/preview/982648a2118e6f.mp3" aria-label="Listen: We can also learn English with VR."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>We can also learn English with VR.</b><em>我們也可以透過 VR 學習英語。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li></ol></section><section class="pv-sec rv" id="s5"><h2><span>5</span>Part 2 · Guide B<em>第二部分・學生 B（體育班）</em></h2><p class="pv-lead">Listen to each line, then say it like a real guide: loud, slow, and with a smile. Tap the star when you can say it without looking.<em>每一句先聽，再像真正的導覽員一樣說出來：大聲、慢慢說、面帶微笑。不看稿也會說了，就點星星。</em></p><h3 class="tp-stop"><i>5</i><span>Sports at Our School <em>學校體育特色</em></span></h3><ol class="pv-read"><li class="pv-rl rv" style="--i:0" data-id="pv-rl500"><button type="button" class="pv-say" data-src="/assets/audio/preview/2cc5eb4b0a8b16.mp3" aria-label="Listen: Our school is good at sports."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>Our school is good at sports.</b><em>我們學校的體育表現很優秀。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:1" data-id="pv-rl501"><button type="button" class="pv-say" data-src="/assets/audio/preview/653f45ed81d4fd.mp3" aria-label="Listen: We have a track and field team and a table tennis team."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>We have a track and field team and a table tennis team.</b><em>我們有田徑隊和桌球隊。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:2" data-id="pv-rl502"><button type="button" class="pv-say" data-src="/assets/audio/preview/8e069a325bc277.mp3" aria-label="Listen: Our teams have won many medals."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>Our teams have won many medals.</b><em>我們的校隊獲得許多獎牌。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li></ol><h3 class="tp-stop"><i>6</i><span>My Sports Life <em>個人訓練經驗</em></span></h3><ol class="pv-read"><li class="pv-rl rv" style="--i:0" data-id="pv-rl600"><button type="button" class="pv-say" data-src="/assets/audio/preview/d040c2de25d781.mp3" aria-label="Listen: I am in the sports class."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>I am in the sports class.</b><em>我是體育班的學生。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:1" data-id="pv-rl601"><button type="button" class="pv-say" data-src="/assets/audio/preview/b3254c97c39074.mp3" aria-label="Listen: My sport is ___."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>My sport is ___.</b><em>我的運動專項是＿＿＿。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:2" data-id="pv-rl602"><button type="button" class="pv-say" data-src="/assets/audio/preview/4b1eae1c35ed5a.mp3" aria-label="Listen: This is where I practice."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>This is where I practice.</b><em>這是我平時練習的地方。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:3" data-id="pv-rl603"><button type="button" class="pv-say" data-src="/assets/audio/preview/bb8275a2980c05.mp3" aria-label="Listen: I practice hard with my teammates."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>I practice hard with my teammates.</b><em>我和隊友一起努力練習。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:4" data-id="pv-rl604"><button type="button" class="pv-say" data-src="/assets/audio/preview/ecedd8b3b54075.mp3" aria-label="Listen: I love sports!"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>I love sports!</b><em>我熱愛運動！</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li></ol><div class="tp-choices"><p>Fill in your sport. Pick the one that is yours:<em>填入你的運動專項，選你自己的那一句：</em></p><ul class="pv-lines pv-lines--plain"><li class="pv-line rv" style="--i:0"><button type="button" class="pv-say" data-src="/assets/audio/preview/8f68d0d5bbdd34.mp3" aria-label="Listen: My sport is track and field."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>My sport is track and field.</b><em>我的運動專項是田徑。</em></div></li><li class="pv-line rv" style="--i:1"><button type="button" class="pv-say" data-src="/assets/audio/preview/f1da70053304ad.mp3" aria-label="Listen: My sport is table tennis."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>My sport is table tennis.</b><em>我的運動專項是桌球。</em></div></li><li class="pv-line rv" style="--i:2"><button type="button" class="pv-say" data-src="/assets/audio/preview/ffb714824f6c24.mp3" aria-label="Listen: My sport is running."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>My sport is running.</b><em>我的運動專項是跑步。</em></div></li><li class="pv-line rv" style="--i:3"><button type="button" class="pv-say" data-src="/assets/audio/preview/5adedfbcdd34db.mp3" aria-label="Listen: My sport is the long jump."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>My sport is the long jump.</b><em>我的運動專項是跳遠。</em></div></li><li class="pv-line rv" style="--i:4"><button type="button" class="pv-say" data-src="/assets/audio/preview/79b3ff898e6387.mp3" aria-label="Listen: My sport is the high jump."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>My sport is the high jump.</b><em>我的運動專項是跳高。</em></div></li><li class="pv-line rv" style="--i:5"><button type="button" class="pv-say" data-src="/assets/audio/preview/1b6043b511da04.mp3" aria-label="Listen: My sport is the relay."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>My sport is the relay.</b><em>我的運動專項是接力。</em></div></li></ul></div><h3 class="tp-stop"><i>7</i><span>Let&#x27;s Talk <em>與外師互動</em></span></h3><p class="tp-lead">Now ask Teacher Dom! Listen carefully to the answer.<em>換你問 Dom 老師！仔細聽老師的回答。</em></p><ol class="pv-read"><li class="pv-rl rv" style="--i:0" data-id="pv-rl700"><button type="button" class="pv-say" data-src="/assets/audio/preview/38762eaf7ac964.mp3" aria-label="Listen: Do you like sports?"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>Do you like sports?</b><em>您喜歡運動嗎？</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:1" data-id="pv-rl701"><button type="button" class="pv-say" data-src="/assets/audio/preview/2f1641c8e610f5.mp3" aria-label="Listen: What is your favorite sport?"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>What is your favorite sport?</b><em>您最喜歡什麼運動？</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li></ol><h3 class="tp-stop"><i>8</i><span>Thank You <em>導覽結尾</em></span></h3><ol class="pv-read"><li class="pv-rl rv" style="--i:0" data-id="pv-rl800"><button type="button" class="pv-say" data-src="/assets/audio/preview/0c6ff7a2f919e6.mp3" aria-label="Listen: We hope you like our school."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>We hope you like our school.</b><em>希望您喜歡我們的學校。</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li><li class="pv-rl rv" style="--i:1" data-id="pv-rl801"><button type="button" class="pv-say" data-src="/assets/audio/preview/40aff59fd5de46.mp3" aria-label="Listen: Thank you for visiting our school!"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.2a4 4 0 0 1 0 5.6"/><path class="w2" d="M18.6 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button><div><b>Thank you for visiting our school!</b><em>謝謝您來參觀我們的學校！</em></div><button type="button" class="pv-star" aria-label="I can say it" aria-pressed="false">★</button></li></ol></section>
+<div class="pv-done rv"><b>You are ready to be a guide!</b><em>你準備好當導覽員了！</em></div>
+</main>
+
+<footer class="pv-foot wrap">Made for Tachu Elementary by <a href="/">My Culture Connect</a> 人師教育協會</footer>
+<script>(function () {
+  var KEY = 'pv:tachu-elem-campus-tour';
+  var done = {};
+  try { done = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (err) {}
+  var items = [].slice.call(document.querySelectorAll('[data-id]'));
+  var slow = false, player = new Audio(), current = null, queue = [];
+
+  function paint() {
+    var n = 0;
+    items.forEach(function (el) {
+      var on = !!done[el.dataset.id]; if (on) n++;
+      el.querySelector('.pv-star').setAttribute('aria-pressed', on);
+    });
+    document.getElementById('n').textContent = n;
+    document.getElementById('t').textContent = items.length;
+    document.getElementById('fill').style.width = (items.length ? n / items.length * 100 : 0) + '%';
+  }
+  var synth = window.speechSynthesis, voice = null;
+  function pickVoice() {
+    if (!synth || voice) return voice;
+    var vs = synth.getVoices().filter(function (v) { return /^en[-_]US/i.test(v.lang); });
+    var like = ['Google US English', 'Samantha', 'Microsoft Aria', 'Microsoft Jenny', 'Microsoft Zira'];
+    for (var i = 0; i < like.length && !voice; i++)
+      voice = vs.filter(function (v) { return v.name.indexOf(like[i]) === 0; })[0] || null;
+    return voice || vs[0] || null;
+  }
+  if (synth) synth.onvoiceschanged = function () { voice = null; pickVoice(); };
+  function stop() {
+    if (current) current.classList.remove('is-playing');
+    current = null; player.pause();
+    if (synth) synth.cancel();
+  }
+  function ended() {
+    stop();
+    if (queue.length) setTimeout(function () { if (queue.length) play(queue.shift()); }, 500);
+  }
+  function play(btn) {
+    stop();
+    current = btn.closest('[data-id], .pv-rl, .pv-lines--plain li') || btn;
+    current.classList.add('is-playing');
+    if (btn.dataset.src) {
+      player.src = btn.dataset.src;
+      player.playbackRate = slow ? 0.7 : 1;
+      player.preservesPitch = true;
+      player.play().catch(stop);
+    } else if (synth) {
+      var u = new SpeechSynthesisUtterance(btn.dataset.say);
+      u.lang = 'en-US'; u.rate = slow ? 0.6 : 0.88;
+      var v = pickVoice(); if (v) u.voice = v;
+      u.onend = ended; u.onerror = stop;
+      synth.speak(u);
+    } else stop();
+  }
+  player.addEventListener('ended', ended);
+
+  document.addEventListener('click', function (ev) {
+    var star = ev.target.closest('.pv-star');
+    if (star) {
+      var id = star.closest('[data-id]').dataset.id;
+      if (done[id]) delete done[id]; else done[id] = 1;
+      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (err) {}
+      paint(); return;
+    }
+    var btn = ev.target.closest('.pv-say') || (ev.target.closest('.pv-word') || document.createElement('i')).querySelector('.pv-say');
+    if (btn) { queue = []; play(btn); }
+  });
+  var slowBtn = document.getElementById('slow'); if (slowBtn) slowBtn.addEventListener('click', function () {
+    slow = !slow; this.setAttribute('aria-pressed', slow);
+  });
+  var allBtn = document.getElementById('all'); if (allBtn) allBtn.addEventListener('click', function () {
+    queue = [].slice.call(document.querySelectorAll('.pv-word .pv-say'));
+    if (queue.length) play(queue.shift());
+  });
+
+  var storyBtn = document.getElementById('story');
+  if (storyBtn) storyBtn.addEventListener('click', function () {
+    queue = [].slice.call(document.querySelectorAll('.pv-rl .pv-say'));
+    if (queue.length) play(queue.shift());
+  });
+
+  /* listening game: hear an English word, tap its meaning */
+  var cards = [].slice.call(document.querySelectorAll('.pv-word')).filter(function (c) { return c.querySelector('.pv-say'); });
+  var gPlay = document.getElementById('g-play');
+  if (gPlay && cards.length >= 4) {
+    var ROUNDS = Math.min(10, cards.length), round = 0, score = 0, answer = null, order = [];
+    var opts = document.getElementById('g-opts'), msg = document.getElementById('g-msg');
+    function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+    function hear() { if (answer) play(answer.querySelector('.pv-say')); }
+    function next() {
+      if (round >= ROUNDS) {
+        msg.textContent = 'Done! ' + score + ' / ' + ROUNDS + '  ' + (score >= ROUNDS - 1 ? '太厲害了！' : '再玩一次會更好！');
+        gPlay.querySelector('span').innerHTML = 'Play again<em>再玩一次</em>'; answer = null; round = 0; return;
+      }
+      answer = order[round]; round++;
+      document.getElementById('g-round').textContent = 'Round ' + round + ' / ' + ROUNDS;
+      var pick = shuffle(cards.filter(function (c) { return c !== answer; })).slice(0, 3).concat([answer]);
+      opts.innerHTML = '';
+      shuffle(pick).forEach(function (c) {
+        var b = document.createElement('button'); b.type = 'button'; b.textContent = c.dataset.zh;
+        b.addEventListener('click', function () {
+          if (!answer || opts.dataset.lock) return;
+          opts.dataset.lock = 1;
+          var ok = c === answer;
+          b.classList.add(ok ? 'right' : 'wrong');
+          if (!ok) [].forEach.call(opts.children, function (x) { if (x.textContent === answer.dataset.zh) x.classList.add('right'); });
+          if (ok) score++;
+          document.getElementById('g-score').textContent = '★ ' + score;
+          msg.textContent = (ok ? 'Yes! ' : 'It is: ') + answer.dataset.en + ' — ' + answer.dataset.zh;
+          setTimeout(function () { delete opts.dataset.lock; msg.textContent = ''; next(); hear(); }, ok ? 1100 : 1900);
+        });
+        opts.appendChild(b);
+      });
+    }
+    gPlay.addEventListener('click', function () {
+      if (!answer) {
+        order = shuffle(cards.slice()).slice(0, ROUNDS); score = 0;
+        document.getElementById('g-score').textContent = '★ 0';
+        gPlay.querySelector('span').innerHTML = 'Listen again<em>再聽一次</em>';
+        msg.textContent = ''; next();
+      }
+      hear();
+    });
+  } else if (gPlay) { document.getElementById('game').closest('section').remove(); }
+
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+    es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } });
+  }, { threshold: 0.08 }) : null;
+  [].forEach.call(document.querySelectorAll('.rv'), function (el) { io ? io.observe(el) : el.classList.add('in'); });
+  paint();
+})();
+</script>
+</body>
+</html>
